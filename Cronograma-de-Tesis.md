@@ -1,8 +1,8 @@
 Puntos a cumplir en la tesis
 
-   ##      -Investigar compatibilidad entre rfid y nfc 
-## 	-Investigar que otras bd se pueden comunicar a android studio
-## 	-Desarrollar el gps en android studio
+   #      -Investigar compatibilidad entre rfid y nfc 
+# 	-Investigar que otras bd se pueden comunicar a android studio
+#	-Desarrollar el gps en android studio
 	-Desarrollar la realidad aumentada
 	-Comunicación de las bd al android studio
 	-Ingresar datos de los libros a la bd según el documento "inventario" y las posiciones geograficas de los libros en cada estante
